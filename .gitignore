@@ -1,0 +1,12 @@
+# Raw PDFs, rendered page images, OCR cache, and vector artifacts
+data/
+embeddings/
+qdrant_db/
+*.zip
+
+# Secrets and Python cache
+.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
